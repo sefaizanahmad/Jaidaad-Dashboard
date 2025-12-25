@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="assets/scss/dashboard.css">
+    <link rel="icon" href="assets/image/web-logo.webp" type="icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+</head>
+<body>
+	<section class="top-navbar position-fixed w-100 z-1 top-0">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand mx-5" href="index.html"><i class="fa-solid fa-house me-3"></i>Jaidaad</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li>
+
+                        </li>
+                    </ul>
+                    <form class="d-flex search-box me-4" role="search">
+                        <input class="form-control me-3 px-3" type="search" placeholder="Search..." aria-label="Search">
+                        <button type="submit" class="search-btn"><i class="fa fa-search"></i></button>
+                    </form>
+
+                    <div class="notification me-4 mt-2">
+                        <a href="#"><i class="fa-regular fa-bell fs-3 text-dark"></i></a>
+                    </div>
+
+                    <div class="dropdown text-end me-4">
+                        <a href="#" class="d-block link-dark text-decoration-none " id="dropdownUser1"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="assets/image/profile.jfif" alt="mdo" width="40" height="40"
+                                class="rounded-circle">
+                        </a>
+                        <ul class="dropdown-menu mt-2 p-2 " style="left: -100px;" aria-labelledby="dropdownUser1">
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                            <li><a class="dropdown-item" href="profile.html" target="_parent">Profile</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Sign out</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+  
+  <div class="container ">
+		<div class="main-body">
+			<div class="row">
+				<div class="col-lg-4">
+					<div class="profile-page">
+						<div class="card_body">
+							<div class="d-flex flex-column align-items-center text-center">
+								<img src="assets/image/profile.jfif" alt="Admin" class="rounded-circle" width="110">
+								<div class="mt-3">
+									<h4>Faizan Ahmad</h4>
+									<p class="text-secondary mb-1">Frontend Developer</p>
+									<p class="text-muted font-size-sm">ITZ-Solution</p>
+									<button class="btn btn-primary">Follow</button>
+									<button class="btn btn-outline-primary">Message</button>
+								</div>
+							</div>
+							<hr class="my-4">
+							<ul class="list-group list-group-flush">
+								<li class="list-group-item d-flex justify-content-between align-items-center flex-wrap">
+									<h6 class="mb-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-globe me-2 icon-inline"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>Website</h6>
+									<span><a href="https://faizanahmad25.github.io/Faizan-Portfolio/" class="text-decoration-none text-secondary link-hover link-primary">Portfolio</a></span>
+								</li>
+								<li class="list-group-item d-flex justify-content-between align-items-center flex-wrap">
+									<h6 class="mb-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-github me-2 icon-inline"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>Github</h6>
+									<span><a href="https://faizanahmad25.github.io/Faizan-Portfolio/" class="text-decoration-none text-secondary link-hover link-primary">Portfolio</a></span>
+								</li>
+								<li class="list-group-item d-flex justify-content-between align-items-center flex-wrap">
+									<h6 class="mb-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-twitter me-2 icon-inline text-info"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>Twitter</h6>
+									<span><a href="https://faizanahmad25.github.io/Faizan-Portfolio/" class="text-decoration-none text-secondary link-hover link-primary">Portfolio</a></span>
+								</li>
+								<li class="list-group-item d-flex justify-content-between align-items-center flex-wrap">
+									<h6 class="mb-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-instagram me-2 icon-inline text-danger"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>Instagram</h6>
+									<span><a href="https://faizanahmad25.github.io/Faizan-Portfolio/" class="text-decoration-none text-secondary link-hover link-primary">Portfolio</a></span>
+								</li>
+								<li class="list-group-item d-flex justify-content-between align-items-center flex-wrap">
+									<h6 class="mb-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-facebook me-2 icon-inline text-primary"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>Facebook</h6>
+									<span><a href="https://faizanahmad25.github.io/Faizan-Portfolio/" class="text-decoration-none text-secondary link-hover link-primary">Portfolio</a></span>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-8">
+					<div class="profile-page">
+						<div class="card_body">
+							<div class="row mb-3">
+								<div class="col-sm-3">
+									<h6 class="mb-0">Full Name</h6>
+								</div>
+								<div class="col-sm-9 text-secondary">
+									<input type="text" class="form-control" value="Faizan Ahmad">
+								</div>
+							</div>
+							<div class="row mb-3">
+								<div class="col-sm-3">
+									<h6 class="mb-0">Email</h6>
+								</div>
+								<div class="col-sm-9 text-secondary">
+									<input type="text" class="form-control" value="faizan@example.com">
+								</div>
+							</div>
+							<div class="row mb-3">
+								<div class="col-sm-3">
+									<h6 class="mb-0">Phone</h6>
+								</div>
+								<div class="col-sm-9 text-secondary">
+									<input type="text" class="form-control" value="(239) 816-9029">
+								</div>
+							</div>
+							<div class="row mb-3">
+								<div class="col-sm-3">
+									<h6 class="mb-0">Mobile</h6>
+								</div>
+								<div class="col-sm-9 text-secondary">
+									<input type="text" class="form-control" value="(320) 380-4539">
+								</div>
+							</div>
+							<div class="row mb-3">
+								<div class="col-sm-3">
+									<h6 class="mb-0">Address</h6>
+								</div>
+								<div class="col-sm-9 text-secondary">
+									<input type="text" class="form-control" value="B-block Sattelite town rawalpindi ">
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-sm-3"></div>
+								<div class="col-sm-9 text-secondary">
+									<input type="button" class="btn btn-outline-primary px-3" value="Save Changes">
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<style>
+
+					</style>
+					<div class="row">
+						<div class="col">
+							<section class="section profile-status" id="resume">
+								<div class="container">
+									<div class="row">
+										<div class="col-lg-6 mt-4">
+											<div class="profile-title">
+												<h5>Profile Status</h5>
+											</div>
+										</div>
+									</div>
+									<div class="row">
+										<div class="col-lg-6 m-15px-tb">
+											<div class="resume-box">
+												<ul>
+													<li>
+														<div class="icon">
+															<i class="fas fa-user-graduate"></i>
+														</div>
+														<span class="time">2019 - 2024</span>
+														<h5>Education</h5>
+														<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+													</li>
+													<li>
+														<div class="icon">
+															<i class="fa-solid fa-laptop-file"></i>
+														</div>
+														<span class="time">2019 - Present</span>
+														<h5>Exprience</h5>
+														<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+													</li>
+													<li>
+														<div class="icon">
+															<i class="fa-solid fa-dice-d6"></i>
+														</div>
+														<span class="time">2019 - Present</span>
+														<h5>Skills</h5>
+														<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+													</li>
+												</ul>
+											</div>
+										</div>
+										<div class="col-lg-6 m-15px-tb">
+											<div class="resume-box">
+												<ul>
+													<li>
+														<div class="icon">
+															<i class="fa-solid fa-hand-holding-dollar"></i>
+														</div>
+														<span class="time">2019 - Present</span>
+														<h5>Investors</h5>
+														<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+													</li>
+													<li>
+														<div class="icon">
+															<i class="fa-solid fa-map"></i>
+														</div>
+														<span class="time">2019 - Present</span>
+														<h5>Projects-Complete</h5>
+														<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+													</li>
+													<li>
+														<div class="icon">
+															<i class="fa-solid fa-user-doctor"></i>
+														</div>
+														<span class="time">2019 - Present</span>
+														<h5>Current-Position</h5>
+														<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+							</section>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+  
+	<script src="assets/scss/js/dashboard.js"></script>
+    <script src="assets/scss/js/bootstrap.min.js"></script>
+</body>
+</html>

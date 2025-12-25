@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="assets/scss/dashboard.css">
+    <link rel="icon" href="assets/image/web-logo.webp" type="icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+</head>
+<body>
+<!-- -------------Top Navbar-------------- -->
+    <section class="top-navbar position-fixed w-100 z-1 top-0">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand mx-5" href="index.html"><i class="fa-solid fa-house me-3"></i>Jaidaad</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li>
+
+                        </li>
+                    </ul>
+                    <form class="d-flex search-box me-4" role="search">
+                        <input class="form-control me-3 px-3" type="search" placeholder="Search..." aria-label="Search">
+                        <button type="submit" class="search-btn"><i class="fa fa-search"></i></button>
+                    </form>
+
+                    <div class="notification me-4 mt-2">
+                        <a href="#"><i class="fa-regular fa-bell fs-3 text-dark"></i></a>
+                    </div>
+
+                    <div class="dropdown text-end me-4">
+                        <a href="#" class="d-block link-dark text-decoration-none " id="dropdownUser1"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="assets/image/profile.jfif" alt="mdo" width="40" height="40"
+                                class="rounded-circle">
+                        </a>
+                        <ul class="dropdown-menu mt-2 p-2 " style="left: -100px;" aria-labelledby="dropdownUser1">
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                            <li><a class="dropdown-item" href="profile.html" target="_parent">Profile</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Sign out</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </section>
+<!-- -------------Sidebar------------------- -->
+    <section class="side-navbar">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 col-md-4 col-lg-3">
+                    <div class="side-bar">
+                        <div class="side">
+                        <nav class="navbar navbar-expand-lg bg-body-tertiary w-100 d-block p-0">
+                            <button style="float: right;" class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon "></span>
+                            </button>
+                            <div class="collapse navbar-collapse sidebar " id="navbarSupportedContent">
+                                <ul class="navbar-nav me-auto w-100 mb-lg-0 d-block">
+                                    <li class="nav-item dropdown">
+                                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-qrcode"></i>Dashboard
+                                        </a>
+                                        <ul class="dropdown-menu side-submenu py-0 px-0 position-relative">
+                                            <li><a class="dropdown-item" href="index.html">Dashboard</a></li>
+                                            
+                                            <li class="nav-item">
+                                                <a href="#" class="dropdown-toggle sub-menu2" data-bs-toggle="dropdown" aria-expanded="false">Analytics
+                                                </a>
+                                                <ul class="submenu2 py-0 px-0 position-relative"> 
+                                                    <li><a class="dropdown-item" href="#">Google</a></li>
+                                                    <li><a class="dropdown-item" href="#">Being-Yahoo</a></li>
+                                                </ul>
+                                            </li>
+
+                                            <li><a class="dropdown-item" href="#">Web master</a></li>
+                                            <li><a class="dropdown-item" href="#">Meta tag</a></li>
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item dropdown">
+                                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-chalkboard-user"></i>Admin
+                                        </a>
+                                        <ul class="dropdown-menu side-submenu py-0 px-0 position-relative"> 
+                                            <li><a class="dropdown-item" href="admin-manage.html">Admin management</a></li>
+                                            <li><a class="dropdown-item" href="manage-admn.html">Manage admin</a></li>
+                                            <li><a class="dropdown-item" href="#">Admin types</a></li>
+                                            <li><a class="dropdown-item" href="permission.html">Permission</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="broker.html"><i class="fa-solid fa-link-slash"></i>Broker</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="investor.html"><i class="fa-solid fa-hand-holding-dollar"></i></i>Buyer/Investor</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="project-list.html"><i class="fa-solid fa-city"></i>Projects</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="business.html"><i class="fa-solid fa-business-time"></i>Business</a>
+                                    </li>
+                                    
+                                    <li class="nav-item">
+                                        <a href="franchise.html"><i class="fa-solid fa-shop"></i>Franchiser</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="services.html"><i class="fa-solid fa-hand-holding-hand"></i>Services</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="marketing.html"><i class="fa-solid fa-chart-simple"></i>Marketing</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="user-manage.html" class="active"><i class="fa-solid fa-user-gear"></i>User Manage</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <li class="nav-item dropdown">
+                                            <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-chalkboard"></i>Advertising
+                                            </a>
+                                            <ul class="dropdown-menu side-submenu py-0 px-0 position-relative">
+                                                <li><a class="dropdown-item" href="#">Email advertising</a></li>
+                                                <li><a class="dropdown-item" href="#">Whatsapp advertising</a></li>
+                                            </ul>
+                                        </li>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#"><i class="fa-solid fa-ranking-star"></i>Seo Management</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <li class="nav-item dropdown">
+                                            <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-chalkboard-user"></i>CMS Management
+                                            </a>
+                                            <ul class="dropdown-menu side-submenu py-0 px-0 position-relative">
+                                                <li><a class=" dropdown-item" href="cms-page.html">Add page</a></li>
+                                            </ul>
+                                        </li>
+                                    </li>
+                                    <li class="nav-item">
+                                        <li class="nav-item dropdown">
+                                            <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-file-circle-question"></i>Faqs Management
+                                            </a>
+                                            <ul class="dropdown-menu side-submenu py-0 px-0 position-relative">
+                                                <li><a class="dropdown-item" href="faqs.html">Faqs question</a></li>
+                                            </ul>
+                                        </li>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#"><i class="fa-brands fa-microblog"></i>Blog Management</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="#"><i class="fa-regular fa-newspaper"></i>News Management</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+                </div>
+<!-- ------------------------------------- -->
+                <div class="col-12 col-md-8 col-lg-9">
+                  <div class="mt-3">
+                    <h2>Dashboard</h2>
+                  </div>
+                  <hr>
+
+    <div class="container">
+    <div class="row mt-4">
+        <div class="col-12 col-sm-12 col-md-12">
+           <div class="user-table-wrapper">
+            <div class="user-table-title">
+                <div class="row">
+                    <div class="col-6  p-0 flex-column justify-content-start justify-content-center">
+                        <h5 class="ml-lg-2">Manage User</h5>
+                    </div>
+                    <div class="col-6  flex-column justify-content-end justify-content-center">
+                        <a href="#" class="btn btn-success"  data-bs-toggle="modal" data-bs-target="#modalForm"><i class="fa-solid fa-plus"></i>
+                        <span>Add New Users</span></a>
+                        <a href="#" class="btn btn-danger me-2" data-bs-toggle="modal" data-bs-target="#exampleModal"><i class="fa-solid fa-trash-can"></i>
+                        <span>Delete</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+            
+            <div class="addpage">
+                <div class="addpage-body">
+                    <div class="table-responsive" id="proTeamScroll" tabindex="2" style="height: 100%; overflow: hidden; outline: none;">
+                        <table class="table page-list">
+                            <thead>
+                                <tr>
+                                    <th scope="col" class="ps-3 ">
+                                        <div class="form-check font-size-20"><input type="checkbox" class="form-check-input" id="contacusercheck"/><label class="form-check-label" for="contacusercheck"></label></div>
+                                    </th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Address</th>
+                                    <th>Phone</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="col" class="ps-3 py-3">
+                                        <div class="form-check font-size-16"><input type="checkbox" class="form-check-input" id="contacusercheck" /><label class="form-check-label" for="contacusercheck"></label></div>
+                                    </th>
+                                    <td>
+                                        <h6 class="mb-0 font-13">Faizan Ahmad</h6>
+                                    </td>
+                                    <td>faizanahmad@gmail.com</td>
+                                    <td>
+                                        <div class="badge-outline">sattelite town rawalpindi</div>
+                                    </td>
+                                    <td>0322-7686802</td>
+                                    <td style="width: 10%;">
+                                        <a href="#" class="table-link">
+                                            <span class="fa-stack">
+                                                <i class="fa fa-square fa-stack-2x"></i>
+                                                <i class="fa fa-pencil fa-stack-1x fa-inverse"></i>
+                                            </span>
+                                        </a>
+                                        <a href="#" class="table-link danger" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                            <span class="fa-stack">
+                                                <i class="fa fa-square fa-stack-2x"></i>
+                                                <i class="fa fa-trash-can fa-stack-1x fa-inverse"></i>
+                                            </span>
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th scope="col" class="ps-3 py-3" >
+                                        <div class="form-check font-size-16"><input type="checkbox" class="form-check-input" id="contacusercheck" /><label class="form-check-label" for="contacusercheck"></label></div>
+                                    </th>
+                                    <td>
+                                        <h6 class="mb-0 font-13">Abdullah</h6>
+                                    </td>
+                                    <td>faizanahmad@gmail.com</td>
+                                    <td>
+                                        <div class="badge-outline">sattelite town rawalpindi</div>
+                                    </td>
+                                    <td>0322-7686802</td>
+                                    <td style="width: 10%;">
+                                        <a href="#" class="table-link ">
+                                            <span class="fa-stack">
+                                                <i class="fa fa-square fa-stack-2x"></i>
+                                                <i class="fa fa-pencil fa-stack-1x fa-inverse"></i>
+                                            </span>
+                                        </a>
+                                        <a href="#" class="table-link danger" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                            <span class="fa-stack">
+                                                <i class="fa fa-square fa-stack-2x"></i>
+                                                <i class="fa fa-trash-can fa-stack-1x fa-inverse"></i>
+                                            </span>
+                                        </a>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th scope="col" class="ps-3 py-3" >
+                                        <div class="form-check font-size-16"><input type="checkbox" class="form-check-input" id="contacusercheck" /><label class="form-check-label" for="contacusercheck"></label></div>
+                                    </th>
+                                    <td>
+                                        <h6 class="mb-0 font-13">Ismail</h6>
+                                    </td>
+                                    <td>faizanahmad@gmail.com</td>
+                                    <td>
+                                        <div class="badge-outline">sattelite town rawalpindi</div>
+                                    </td>
+                                    <td>0322-7686802</td>
+                                    <td style="width: 10%;">
+                                        <a href="#" class="table-link ">
+                                            <span class="fa-stack">
+                                                <i class="fa fa-square fa-stack-2x"></i>
+                                                <i class="fa fa-pencil fa-stack-1x fa-inverse"></i>
+                                            </span>
+                                        </a>
+                                        <a href="#" class="table-link danger" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                            <span class="fa-stack">
+                                                <i class="fa fa-square fa-stack-2x"></i>
+                                                <i class="fa fa-trash-can fa-stack-1x fa-inverse"></i>
+                                            </span>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+</div>
+           
+           </div>
+        </div>
+    </div>
+    </div>
+          </div>              
+    </section>
+
+<!-- Delete Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Delete User</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Are You Sure You Want To Delete This <br>Records
+        <p class="text-danger">This Action Cannot Be Undone</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-primary">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Add Modal -->
+<div class="modal fade" id="modalForm" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content w-75 h-100 ">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Add User</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-control" id="#" name="name" placeholder="Name" />
+                    </div>
+                    <div class="mb-">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" id="password" name="password" placeholder="Email" />
+                    </div>
+                    <div class="mb-">
+                        <label class="form-label">Address</label>
+                        <input type="text" class="form-control" id="password" name="password" placeholder="Address" />
+                    </div>
+                    <div class="mb-2">
+                        <label class="form-label">Phone</label>
+                        <input type="text" class="form-control" id="password" name="password" placeholder="+92" />
+                    </div>
+                    <div class="modal-footer d-block">
+                        <button type="submit" class="btn btn-primary float-end">Add</button>
+                        <button type="submit" class="btn btn-secondary float-end" data-bs-dismiss="modal">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+     
+    <script src="assets/scss/js/dashboard.js"></script>
+    <script src="assets/scss/js/bootstrap.min.js"></script>
+</body>
+</html>
